@@ -16,10 +16,89 @@
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.mini{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:19px}.mini .emoji{font-size:25px}.mini h3{margin:10px 0 4px;font-size:16px}.mini p{margin:0;color:var(--muted);font-size:13px}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.step{padding:18px 0}.num{width:32px;height:32px;border-radius:10px;background:var(--soft);color:var(--brand);display:grid;place-items:center;font-weight:850}.step h3{margin:10px 0 4px;font-size:15px}.step p{margin:0;color:var(--muted);font-size:13px}
 .result{display:none;margin-top:18px;border:1px solid #c9d9ca;background:#f1f6f0;border-radius:16px;padding:17px}.result.show{display:block}.result h3{margin:0 0 8px}.result p{margin:5px 0;color:#435348;font-size:14px}.footer{padding:35px 0 50px;color:var(--muted);font-size:12px}.footline{border-top:1px solid var(--line);padding-top:20px}
 @media(max-width:760px){nav a:not(.pill){display:none}.hero{grid-template-columns:1fr;padding-top:30px}.hero-card{min-height:230px}.cards,.steps{grid-template-columns:1fr}.formgrid{grid-template-columns:1fr}.full{grid-column:auto}.top{height:65px}.panel{padding:18px}}
+
+/* Sandbox marketplace interactions */
+.demo-banner{margin:18px 0;background:#edf5ed;border:1px solid #c9dacb;color:#285b43;padding:13px 16px;border-radius:14px;font-size:13px}
+.demo-layout{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.demo-list{display:grid;gap:10px}
+.demo-person{display:flex;align-items:center;gap:12px;padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+.avatar{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--soft);font-weight:850;color:var(--brand);flex:none}
+.demo-person p{margin:2px 0 0;color:var(--muted);font-size:12px}
+.demo-person button{margin-left:auto;white-space:nowrap}
+.demo-chat{border:1px solid var(--line);border-radius:16px;padding:14px;background:var(--card);min-height:300px;display:flex;flex-direction:column}
+.chat-head{font-weight:800;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.chat-messages{flex:1;display:flex;flex-direction:column;gap:9px;padding:12px 0;max-height:260px;overflow:auto}
+.bubble{max-width:85%;padding:9px 12px;border-radius:14px;background:var(--soft);font-size:13px}
+.bubble.mine{align-self:flex-end;background:#285b43;color:white}
+.chat-compose{display:flex;gap:8px}
+.chat-compose input{min-width:0;flex:1;border:1px solid var(--line);border-radius:11px;padding:10px;font:inherit;background:var(--card);color:var(--ink)}
+.demo-listing{border:1px solid var(--line);border-radius:15px;padding:15px;background:var(--card)}
+.demo-listing h3{margin:5px 0}.demo-listing p{margin:5px 0;color:var(--muted);font-size:13px}
+.demo-listing .meta{font-size:11px;color:var(--brand);font-weight:800;text-transform:uppercase;letter-spacing:.5px}
+.demo-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.demo-actions button,.smallbtn{cursor:pointer}
+.status{font-size:12px;color:var(--brand);font-weight:750;margin-top:8px}
+@media(max-width:760px){.demo-layout{grid-template-columns:1fr}}
+
+
+/* Screen-based navigation */
+body.screen-mode main > section{display:none}
+body.screen-mode main > section.active-screen{display:block;animation:screenIn .18s ease-out}
+@keyframes screenIn{from{opacity:.65;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+.screen-nav{display:flex;gap:8px;overflow-x:auto;padding:10px 0 13px;scrollbar-width:thin;border-bottom:1px solid var(--line)}
+.screen-nav a{flex:none;text-decoration:none;color:var(--muted);font-size:13px;font-weight:750;padding:9px 13px;border-radius:999px;background:var(--card);border:1px solid var(--line)}
+.screen-nav a.active{background:var(--brand);border-color:var(--brand);color:white}
+.screen-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:22px 0 4px}
+.screen-heading small{color:var(--muted)}
+@media(max-width:650px){.top{height:auto;min-height:68px;flex-wrap:wrap;padding-top:10px;padding-bottom:8px}nav{width:100%;overflow-x:auto;gap:16px;padding-bottom:5px}nav a{white-space:nowrap}.screen-nav{margin:0 -4px}}
+
+
+/* Profile, inbox and notification demo */
+.account-tools{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:16px 0}
+.profile-card{display:flex;gap:13px;align-items:flex-start;border:1px solid var(--line);border-radius:16px;padding:15px;background:var(--card)}
+.profile-avatar{width:58px;height:58px;border-radius:18px;background:var(--soft);display:grid;place-items:center;font-size:20px;font-weight:850;color:var(--brand);flex:none}
+.profile-card h3{margin:0 0 3px}.profile-card p{margin:4px 0;color:var(--muted);font-size:13px}
+.inbox-list{display:grid;gap:8px}.inbox-row{width:100%;display:flex;align-items:center;gap:10px;text-align:left;padding:11px;border:1px solid var(--line);border-radius:13px;background:var(--card);color:var(--ink);cursor:pointer}
+.inbox-row strong{display:block}.inbox-row small{display:block;color:var(--muted);margin-top:2px}.unread-dot{margin-left:auto;background:var(--brand);color:#fff;border-radius:99px;min-width:22px;text-align:center;padding:2px 6px;font-size:11px;font-weight:800}
+.notify-box{border:1px solid var(--line);border-radius:15px;padding:14px;background:var(--card)}
+.notify-item{padding:9px 0;border-bottom:1px solid var(--line);font-size:13px}.notify-item:last-child{border-bottom:0}
+.profile-actions{display:flex;gap:7px;flex-wrap:wrap;margin-top:9px}
+@media(max-width:760px){.account-tools{grid-template-columns:1fr}}
+
+
+.nav-count{display:inline-grid;place-items:center;min-width:19px;height:19px;padding:0 5px;margin-left:3px;border-radius:99px;background:#285b43;color:white;font-size:11px;font-weight:850}
+.notification-panel{max-width:760px}
+.notification-summary{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.notification-summary strong{font-size:18px}.notification-summary p{margin:3px 0 0;color:var(--muted);font-size:13px}
+.notification-list{display:grid}
+.notification-row{width:100%;display:flex;align-items:center;gap:13px;text-align:left;padding:16px 5px;border:0;border-bottom:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+.notification-row:last-child{border-bottom:0}
+.notification-icon{width:40px;height:40px;border-radius:13px;background:var(--soft);display:grid;place-items:center;font-size:18px;flex:none}
+.notification-copy{display:grid;gap:3px;flex:1}.notification-copy strong{font-size:14px}.notification-copy small{font-size:12px;color:var(--muted)}
+.notification-time{opacity:.8}.unread-mark{width:9px;height:9px;border-radius:50%;background:var(--brand);flex:none}
+.notification-row.read .unread-mark{background:transparent}
+.notification-row.read .notification-copy strong{font-weight:600}
+@media(max-width:600px){.notification-summary{align-items:flex-start;flex-direction:column}}
+
 </style>
 </head>
 <body>
-<header class="wrap top"><div class="logo">Task<span>Bridge</span></div><nav><a href="#dashboard">Overview</a><a href="#marketplace">Explore</a><a href="#request">Remote Requests</a><a href="#help">Help</a><a class="pill" href="#dashboard">Open demo</a></nav></header>
+<header class="wrap top"><div class="logo">Task<span>Bridge</span></div><nav><a href="#dashboard">Overview</a><a href="#marketplace">Explore</a><a href="#request">Remote Requests</a><a href="#sandbox">Sandbox</a><a href="#help">Help</a><a class="pill" href="#dashboard">Open demo</a></nav>
+</header>
+<div class="wrap">
+ <div class="screen-nav" id="screen-nav" aria-label="TaskBridge demo screens">
+  <a href="#dashboard" data-screen="dashboard" class="active">Overview</a>
+  <a href="#sandbox" data-screen="sandbox">Accounts & chat</a>
+  <a href="#marketplace" data-screen="marketplace">Marketplace</a>
+  <a href="#request" data-screen="request">Remote requests</a>
+  <a href="#notifications" data-screen="notifications">Notifications <span id="notification-count" class="nav-count">3</span></a><a href="#saved" data-screen="saved">Saved</a>
+  <a href="#reviews" data-screen="reviews">Reviews</a>
+  <a href="#settings" data-screen="settings">Settings</a>
+  <a href="#help" data-screen="help">Help</a>
+ </div>
+ <div class="screen-heading"><small id="screen-caption">Overview · Screen 1</small><small>TaskBridge demo preview</small></div>
+</div>
+
 <main class="wrap">
 <section class="hero">
 <div><div class="eyebrow">One world. More ways to help.</div><h1>Make distance<br>feel smaller.</h1><p>Remote Requests is a TaskBridge concept for asking for help with research, planning and local enquiries across borders.</p><a class="pill" href="#request" style="display:inline-block;text-decoration:none;margin-top:12px">Try the demo preview</a></div>
@@ -38,6 +117,60 @@
 <p style="color:var(--muted);margin:6px 0 0">Your dashboard is a preview. No real accounts, task activity or personal data are connected.</p>
 </div>
 </section>
+
+<section id="sandbox">
+ <div class="section-title"><h2>Interactive sandbox</h2><p>Try fictional profiles, listings and conversations in a safe, local preview.</p></div>
+ <div class="demo-banner"><strong>Sandbox only:</strong> All names and activity below are fictional. Messages and listings stay in this browser session; nothing is sent to a person or published as a real job. Do not enter personal or contact information.</div>
+ <div class="section-title"><h2>Demo accounts</h2><p>Choose a fictional profile to preview how a future directory might work.</p></div>
+ <div class="demo-layout">
+  <div class="panel"><div class="demo-list" id="people-list">
+   <div class="demo-person"><div class="avatar">AM</div><div><strong>Alex Morgan</strong><p>Tasker · Research & organisation</p></div><button class="pill choose-person" data-person="Alex Morgan" style="padding:8px 12px">Chat</button></div>
+   <div class="demo-person"><div class="avatar">SK</div><div><strong>Sam Kimani</strong><p>Tasker · Local information</p></div><button class="pill choose-person" data-person="Sam Kimani" style="padding:8px 12px">Chat</button></div>
+   <div class="demo-person"><div class="avatar">JT</div><div><strong>Jordan Taylor</strong><p>Busy Person · Travel research</p></div><button class="pill choose-person" data-person="Jordan Taylor" style="padding:8px 12px">Chat</button></div>
+  </div></div>
+  <div class="demo-chat">
+   <div class="chat-head" id="chat-title">Demo chat · Alex Morgan</div>
+   <div class="chat-messages" id="chat-messages"><div class="bubble">Hello! This is a sample conversation in the TaskBridge sandbox.</div><div class="bubble mine">Hi Alex, I'd like to see how messaging works.</div><div class="bubble">Sure — you can type a sample message below.</div></div>
+   <div class="chat-compose"><input id="chat-input" maxlength="240" placeholder="Write a demo message…"><button class="pill" id="send-demo">Send</button></div>
+   <div class="hint">Messages are simulated and disappear when this page session ends.</div>
+  </div>
+ </div>
+
+ <div class="section-title"><h2>Profile previews</h2><p>Open a fictional profile to see the kind of information a member page could show.</p></div>
+ <div class="account-tools" id="profile-directory">
+  <article class="profile-card"><div class="profile-avatar">AM</div><div><h3>Alex Morgan</h3><p>Tasker · Research & organisation</p><p>Enjoys turning complex information into clear, useful summaries.</p><div class="status">★ 4.9 · 18 demo reviews</div><div class="profile-actions"><button class="pill view-profile" data-profile="Alex Morgan" style="padding:8px 12px">View profile</button><button class="pill choose-person" data-person="Alex Morgan" style="padding:8px 12px">Message</button></div></div></article>
+  <article class="profile-card"><div class="profile-avatar">SK</div><div><h3>Sam Kimani</h3><p>Tasker · Local information</p><p>Helps organise public information about places and services.</p><div class="status">★ 4.8 · 12 demo reviews</div><div class="profile-actions"><button class="pill view-profile" data-profile="Sam Kimani" style="padding:8px 12px">View profile</button><button class="pill choose-person" data-person="Sam Kimani" style="padding:8px 12px">Message</button></div></div></article>
+  <article class="profile-card"><div class="profile-avatar">JT</div><div><h3>Jordan Taylor</h3><p>Busy Person · Travel research</p><p>Creates clear requests and appreciates regular progress updates.</p><div class="status">★ 5.0 · 9 demo reviews</div><div class="profile-actions"><button class="pill view-profile" data-profile="Jordan Taylor" style="padding:8px 12px">View profile</button><button class="pill choose-person" data-person="Jordan Taylor" style="padding:8px 12px">Message</button></div></div></article>
+ </div>
+ <div class="account-tools">
+  <div class="panel"><div class="section-title" style="margin-top:0"><h2>Demo inbox</h2><p>Choose a conversation to open it.</p></div><div class="inbox-list" id="demo-inbox">
+   <button class="inbox-row" data-open-chat="Alex Morgan"><span class="avatar">AM</span><span><strong>Alex Morgan</strong><small>Sure — happy to help with the sample.</small></span><span class="unread-dot" id="unread-alex">1</span></button>
+   <button class="inbox-row" data-open-chat="Sam Kimani"><span class="avatar">SK</span><span><strong>Sam Kimani</strong><small>I can gather some public information.</small></span><span class="unread-dot" id="unread-sam">2</span></button>
+   <button class="inbox-row" data-open-chat="Jordan Taylor"><span class="avatar">JT</span><span><strong>Jordan Taylor</strong><small>Thanks for the update!</small></span><span class="unread-dot" id="unread-jordan">1</span></button>
+  </div></div>
+  <div class="panel"><h2>Notifications</h2><p>See your updates in one simple list.</p><a class="pill" href="#notifications" style="display:inline-block;text-decoration:none;padding:8px 13px">Open notifications</a></div>
+ </div>
+ <div id="profile-detail" class="panel" hidden aria-live="polite"></div>
+
+ <div class="section-title"><h2>Post a sample listing</h2><p>Test the listing form and see your fictional listing appear below.</p></div>
+ <div class="panel">
+  <div class="formgrid">
+   <div class="field"><label for="listing-title">Listing title</label><input id="listing-title" maxlength="70" placeholder="e.g. Organise a research summary"></div>
+   <div class="field"><label for="listing-category">Category</label><select id="listing-category"><option>Research assistance</option><option>Planning & organisation</option><option>Local information</option><option>Creative support</option></select></div>
+   <div class="field full"><label for="listing-details">Description</label><textarea id="listing-details" maxlength="400" placeholder="Describe the fictional task for this preview…"></textarea></div>
+   <div class="field"><label for="listing-budget">Example budget label</label><select id="listing-budget"><option>Small sample task</option><option>Medium sample task</option><option>Large sample task</option><option>To be discussed in demo</option></select></div>
+  </div>
+  <button class="pill previewbtn" id="create-listing">Add sample listing</button>
+  <p class="hint">Use fictional details only. No money is offered or exchanged.</p>
+ </div>
+ <div class="section-title"><h2>Sample listings</h2><p>Fictional examples and anything you add above will appear here.</p></div>
+ <div class="cards" id="demo-listings">
+  <article class="demo-listing"><div class="meta">Fictional · Research</div><h3>Compare study resources</h3><p>Organise a short list of publicly available learning resources.</p><div class="status">Demo listing · Open preview</div><div class="demo-actions"><button class="pill apply-demo" style="padding:8px 12px">Show interest</button></div></article>
+  <article class="demo-listing"><div class="meta">Fictional · Planning</div><h3>Plan a simple workspace</h3><p>Suggest a practical layout and organisation checklist.</p><div class="status">Demo listing · Open preview</div><div class="demo-actions"><button class="pill apply-demo" style="padding:8px 12px">Show interest</button></div></article>
+ </div>
+ <p id="sandbox-feedback" class="hint" aria-live="polite">Demo activity will be shown here.</p>
+</section>
+
 <section id="marketplace">
 <div class="section-title"><h2>Explore the marketplace concept</h2><p>Fictional examples showing how task categories could be presented.</p></div>
 <div class="cards">
@@ -70,6 +203,20 @@
 <div class="field full"><label><input id="dark-toggle" type="checkbox" style="width:auto;margin-right:8px">Try dark appearance</label><div class="hint">This changes the colours locally; it does not save an account preference.</div></div>
 </div>
 </section>
+
+<section id="notifications">
+ <div class="section-title"><h2>Notifications</h2><p>Your latest TaskBridge demo updates, all in one place.</p></div>
+ <div class="panel notification-panel">
+  <div class="notification-summary"><div><strong id="notification-total">3 notifications</strong><p>Updates from your demo activity</p></div><button class="pill" id="mark-all-read" style="padding:8px 13px">Mark all read</button></div>
+  <div class="notification-list" id="notification-list">
+   <button class="notification-row unread" data-notification><span class="notification-icon">💬</span><span class="notification-copy"><strong>New message from Alex Morgan</strong><small>Alex sent you a sample message.</small><small class="notification-time">A few minutes ago</small></span><span class="unread-mark"></span></button>
+   <button class="notification-row unread" data-notification><span class="notification-icon">📋</span><span class="notification-copy"><strong>New sample listing</strong><small>A fictional research listing was added.</small><small class="notification-time">Earlier today</small></span><span class="unread-mark"></span></button>
+   <button class="notification-row unread" data-notification><span class="notification-icon">⭐</span><span class="notification-copy"><strong>New demo review</strong><small>Sam Kimani received a sample review.</small><small class="notification-time">Yesterday</small></span><span class="unread-mark"></span></button>
+  </div>
+  <p class="hint">These are fictional notifications created for the preview.</p>
+ </div>
+</section>
+
 <section id="help">
 <div class="section-title"><h2>Help centre</h2><p>Quick answers about this concept preview.</p></div>
 <div class="panel">
@@ -132,5 +279,156 @@ document.getElementById('make').addEventListener('click',()=>{
  document.getElementById('summary').textContent=`From ${from} to ${to} · ${cat} · Currency: ${cur} · Timeframe: ${timing} · ${zone}. Details: ${details}`;
  document.getElementById('result').classList.add('show');
 });
+
+// Fictional sandbox only: all state is held in memory for this page session.
+let activeDemoPerson = "Alex Morgan";
+document.querySelectorAll(".choose-person").forEach(btn=>{
+ btn.addEventListener("click",()=>{
+  activeDemoPerson = btn.dataset.person;
+  document.getElementById("chat-title").textContent = "Demo chat · " + activeDemoPerson;
+  const area = document.getElementById("chat-messages");
+  area.innerHTML = '<div class="bubble">You are viewing a fictional conversation with '+activeDemoPerson+'.</div><div class="bubble">This is a safe preview — no real person receives messages.</div>';
+  document.getElementById("sandbox-feedback").textContent = "Opened the sample conversation with "+activeDemoPerson+".";
+ });
+});
+document.getElementById("send-demo").addEventListener("click",()=>{
+ const input = document.getElementById("chat-input");
+ const value = input.value.trim();
+ if(!value){document.getElementById("sandbox-feedback").textContent="Type a sample message first.";return;}
+ const area = document.getElementById("chat-messages");
+ const bubble = document.createElement("div");
+ bubble.className = "bubble mine";
+ bubble.textContent = value;
+ area.appendChild(bubble);
+ const reply = document.createElement("div");
+ reply.className = "bubble";
+ reply.textContent = "Demo reply from "+activeDemoPerson+": Thanks! This is an automatic sample response.";
+ area.appendChild(reply);
+ area.scrollTop = area.scrollHeight;
+ input.value = "";
+ document.getElementById("sandbox-feedback").textContent = "Sample message added to the fictional chat.";
+});
+document.getElementById("chat-input").addEventListener("keydown",e=>{
+ if(e.key==="Enter") document.getElementById("send-demo").click();
+});
+document.getElementById("create-listing").addEventListener("click",()=>{
+ const title=document.getElementById("listing-title").value.trim();
+ const details=document.getElementById("listing-details").value.trim();
+ const category=document.getElementById("listing-category").value;
+ const budget=document.getElementById("listing-budget").value;
+ const feedback=document.getElementById("sandbox-feedback");
+ if(!title || !details){feedback.textContent="Please add a sample title and description.";return;}
+ const card=document.createElement("article");
+ card.className="demo-listing";
+ const meta=document.createElement("div");meta.className="meta";meta.textContent="Fictional · "+category;
+ const heading=document.createElement("h3");heading.textContent=title;
+ const desc=document.createElement("p");desc.textContent=details;
+ const budgetLine=document.createElement("p");budgetLine.textContent="Example: "+budget;
+ const status=document.createElement("div");status.className="status";status.textContent="Demo listing · Created in this session";
+ const actions=document.createElement("div");actions.className="demo-actions";
+ const interest=document.createElement("button");interest.className="pill apply-demo";interest.style.padding="8px 12px";interest.textContent="Show interest";
+ actions.appendChild(interest);
+ card.append(meta,heading,desc,budgetLine,status,actions);
+ document.getElementById("demo-listings").prepend(card);
+ document.getElementById("listing-title").value="";
+ document.getElementById("listing-details").value="";
+ feedback.textContent="Your fictional listing has been added to the preview below.";
+});
+document.getElementById("demo-listings").addEventListener("click",e=>{
+ if(e.target.classList.contains("apply-demo")){
+  e.target.textContent="Interest noted ✓";
+  e.target.disabled=true;
+  document.getElementById("sandbox-feedback").textContent="Your interest was recorded in this demo only. No application was sent.";
+ }
+});
+
+
+// Screen navigation: each main section is presented as a separate in-page screen.
+(function(){
+ const sections=[...document.querySelectorAll("main > section")];
+ const nav=[...document.querySelectorAll("[data-screen]")];
+ const labels={dashboard:"Overview",sandbox:"Accounts & chat",marketplace:"Marketplace",request:"Remote requests",saved:"Saved ideas",reviews:"Reviews",settings:"Settings",help:"Help centre",notifications:"Notifications",categories:"Categories",how:"How it works"};
+ function showScreen(id){
+  let target=document.getElementById(id);
+  if(!target || !sections.includes(target)) target=document.getElementById("dashboard");
+  sections.forEach(s=>s.classList.toggle("active-screen",s===target));
+  nav.forEach(a=>a.classList.toggle("active",a.dataset.screen===target.id));
+  const caption=document.getElementById("screen-caption");
+  if(caption) caption.textContent=(labels[target.id]||"TaskBridge")+" · Screen";
+  history.replaceState(null,"","#"+target.id);
+  window.scrollTo({top:0,behavior:"smooth"});
+ }
+ document.body.classList.add("screen-mode");
+ const initial=location.hash.slice(1);
+ showScreen(initial || "dashboard");
+ document.addEventListener("click",e=>{
+  const link=e.target.closest('a[href^="#"]');
+  if(!link) return;
+  const id=link.getAttribute("href").slice(1);
+  const target=document.getElementById(id);
+  if(target && sections.includes(target)){
+   e.preventDefault();
+   showScreen(id);
+  }
+ });
+})();
+
+
+// Profile cards, inbox and notifications are fictional and session-only.
+const demoProfileData={
+ "Alex Morgan":{role:"Tasker · Research & organisation",bio:"Enjoys turning complex information into clear, useful summaries.",rating:"4.9",reviews:"18",skills:"Research, summaries, organisation"},
+ "Sam Kimani":{role:"Tasker · Local information",bio:"Helps organise publicly available information about places and services.",rating:"4.8",reviews:"12",skills:"Local research, comparisons, enquiries"},
+ "Jordan Taylor":{role:"Busy Person · Travel research",bio:"Creates clear requests and appreciates regular progress updates.",rating:"5.0",reviews:"9",skills:"Travel research, planning, clear briefs"}
+};
+document.querySelectorAll(".view-profile").forEach(btn=>btn.addEventListener("click",()=>{
+ const name=btn.dataset.profile, d=demoProfileData[name], box=document.getElementById("profile-detail");
+ box.hidden=false;
+ box.innerHTML="";
+ const h=document.createElement("h2");h.textContent=name+" · Profile";
+ const role=document.createElement("p");role.textContent=d.role;
+ const bio=document.createElement("p");bio.textContent=d.bio;
+ const skills=document.createElement("p");skills.textContent="Demo skills: "+d.skills;
+ const rating=document.createElement("p");rating.textContent="★ "+d.rating+" · "+d.reviews+" fictional reviews";
+ const close=document.createElement("button");close.className="pill";close.textContent="Close profile";close.style.padding="8px 12px";close.onclick=()=>box.hidden=true;
+ box.append(h,role,bio,skills,rating,close);
+ box.scrollIntoView({behavior:"smooth",block:"nearest"});
+}));
+document.querySelectorAll("[data-open-chat]").forEach(btn=>btn.addEventListener("click",()=>{
+ const name=btn.dataset.openChat;
+ const chooser=[...document.querySelectorAll(".choose-person")].find(x=>x.dataset.person===name);
+ if(chooser) chooser.click();
+ const key=name==="Alex Morgan"?"alex":name==="Sam Kimani"?"sam":"jordan";
+ const unread=document.getElementById("unread-"+key);if(unread) unread.textContent="✓";
+ const note=document.createElement("div");note.className="notify-item";note.textContent="✓ Opened the sample conversation with "+name+".";
+ document.getElementById("demo-notifications").prepend(note);
+}));
+document.getElementById("clear-notifications").addEventListener("click",()=>{
+ document.getElementById("demo-notifications").innerHTML='<div class="notify-item">You are all caught up in this demo.</div>';
+ document.querySelectorAll(".unread-dot").forEach(x=>x.textContent="✓");
+ document.getElementById("sandbox-feedback").textContent="Demo notifications marked as read.";
+});
+
+
+// Simple notification count and list interactions (fictional preview only).
+(function(){
+ const rows=[...document.querySelectorAll("[data-notification]")];
+ const countEl=document.getElementById("notification-count");
+ const totalEl=document.getElementById("notification-total");
+ function refresh(){
+  const n=rows.filter(r=>r.classList.contains("unread")).length;
+  if(countEl){countEl.textContent=String(n);countEl.style.display=n?"inline-grid":"none";}
+  if(totalEl) totalEl.textContent=n+" unread notification"+(n===1?"":"s");
+ }
+ rows.forEach(row=>row.addEventListener("click",()=>{
+  row.classList.remove("unread");row.classList.add("read");refresh();
+ }));
+ const mark=document.getElementById("mark-all-read");
+ if(mark) mark.addEventListener("click",()=>{
+  rows.forEach(row=>{row.classList.remove("unread");row.classList.add("read");});
+  refresh();
+ });
+ refresh();
+})();
+
 </script>
 </body></html>
