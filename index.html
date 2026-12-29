@@ -4,7 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>TaskBridge — Remote Requests</title>
-<meta name="description" content="TaskBridge concept preview for international remote requests.">
+<meta name="description" content="TaskBridge concept preview for tasks, remote requests and planning.">
+<meta name="google-site-verification" content="kADz2Vr4-6cGMs9Sbvf4skjU2_JQwdRUumuCjyd3JRU" />
 <style>
 :root{--bg:#e8eee6;--card:#fbfcf9;--ink:#18251e;--muted:#647268;--line:#d8e1d7;--brand:#285b43;--brand2:#6f967c;--soft:#e3ece3;--green:#e8f7ef;--shadow:0 18px 50px #183b2818}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}
@@ -18,12 +19,66 @@
 </style>
 </head>
 <body>
-<header class="wrap top"><div class="logo">Task<span>Bridge</span></div><nav><a href="#how">How it works</a><a href="#categories">Categories</a><a class="pill" href="#request">Explore demo</a></nav></header>
+<header class="wrap top"><div class="logo">Task<span>Bridge</span></div><nav><a href="#dashboard">Overview</a><a href="#marketplace">Explore</a><a href="#request">Remote Requests</a><a href="#help">Help</a><a class="pill" href="#dashboard">Open demo</a></nav></header>
 <main class="wrap">
 <section class="hero">
 <div><div class="eyebrow">One world. More ways to help.</div><h1>Make distance<br>feel smaller.</h1><p>Remote Requests is a TaskBridge concept for asking for help with research, planning and local enquiries across borders.</p><a class="pill" href="#request" style="display:inline-block;text-decoration:none;margin-top:12px">Try the demo preview</a></div>
 <div class="hero-card"><span class="tag">GLOBAL REQUEST · SAMPLE</span><div class="route"><span class="flag">🇰🇪</span><div><strong>Nairobi, Kenya</strong><small>Request created</small></div><div class="route-line"></div><span class="flag">🇬🇧</span><div><strong>London, UK</strong><small>Destination</small></div></div><h2 style="font-size:24px;margin:20px 0 5px">Plan from anywhere.</h2><div style="color:#dedcff">A clear request. Helpful local information. You stay in control.</div></div>
 </section>
+
+<section id="dashboard">
+<div class="section-title"><h2>Your TaskBridge overview</h2><p>A guided look at the areas a future platform could bring together.</p></div>
+<div class="cards">
+<article class="mini"><div class="emoji">🌍</div><h3>Remote Requests</h3><p>Explore information and planning requests across countries.</p></article>
+<article class="mini"><div class="emoji">🧭</div><h3>Discover tasks</h3><p>Browse illustrative task categories and examples.</p></article>
+<article class="mini"><div class="emoji">🔖</div><h3>Saved ideas</h3><p>Keep track of demo examples you want to revisit.</p></article>
+</div>
+<div class="panel" style="margin-top:16px">
+<strong>Demo activity</strong>
+<p style="color:var(--muted);margin:6px 0 0">Your dashboard is a preview. No real accounts, task activity or personal data are connected.</p>
+</div>
+</section>
+<section id="marketplace">
+<div class="section-title"><h2>Explore the marketplace concept</h2><p>Fictional examples showing how task categories could be presented.</p></div>
+<div class="cards">
+<article class="mini"><div class="emoji">📦</div><h3>Pickup & delivery planning</h3><p>Example · Local errands and delivery coordination.</p></article>
+<article class="mini"><div class="emoji">🗂️</div><h3>Workspace organisation</h3><p>Example · Planning and organising everyday spaces.</p></article>
+<article class="mini"><div class="emoji">🔎</div><h3>Research assistance</h3><p>Example · Finding and organising useful information.</p></article>
+</div>
+</section>
+<section id="saved">
+<div class="section-title"><h2>Saved ideas</h2><p>Try the sample save controls. They only change this page while it is open.</p></div>
+<div class="cards">
+<article class="mini"><h3>Travel research example</h3><p>Compare locations and gather useful links.</p><button class="pill save-demo" style="margin-top:14px">Save example</button></article>
+<article class="mini"><h3>Workspace planning example</h3><p>Outline a simple organisation plan.</p><button class="pill save-demo" style="margin-top:14px">Save example</button></article>
+<article class="mini"><h3>Local services research</h3><p>Collect publicly available service information.</p><button class="pill save-demo" style="margin-top:14px">Save example</button></article>
+</div><p id="saved-note" class="hint" aria-live="polite">No examples saved in this preview yet.</p>
+</section>
+<section id="reviews">
+<div class="section-title"><h2>Trust & community</h2><p>Sample review cards illustrate how feedback could appear after a completed task in a future service.</p></div>
+<div class="cards">
+<article class="mini"><div class="emoji">★★★★★</div><h3>Clear communication</h3><p>“The instructions were easy to understand.” — Fictional demo review</p></article>
+<article class="mini"><div class="emoji">★★★★★</div><h3>Helpful updates</h3><p>“I appreciated the progress updates.” — Fictional demo review</p></article>
+<article class="mini"><div class="emoji">★★★★★</div><h3>Well organised</h3><p>“Everything was clearly explained.” — Fictional demo review</p></article>
+</div>
+</section>
+<section id="settings">
+<div class="section-title"><h2>Preferences</h2><p>Preview-only display settings.</p></div>
+<div class="panel formgrid">
+<div class="field"><label for="display-currency">Display currency</label><select id="display-currency"><option>GBP — British pound</option><option>KES — Kenyan shilling</option><option>USD — US dollar</option><option>EUR — Euro</option></select></div>
+<div class="field"><label for="display-language">Language</label><select id="display-language"><option>English</option><option>Kiswahili (preview)</option><option>French (preview)</option></select></div>
+<div class="field full"><label><input id="dark-toggle" type="checkbox" style="width:auto;margin-right:8px">Try dark appearance</label><div class="hint">This changes the colours locally; it does not save an account preference.</div></div>
+</div>
+</section>
+<section id="help">
+<div class="section-title"><h2>Help centre</h2><p>Quick answers about this concept preview.</p></div>
+<div class="panel">
+<h3>Is TaskBridge a live marketplace?</h3><p style="color:var(--muted)">No. This website is a concept preview. It does not connect people to real tasks or enable applications, messaging, bookings or payments.</p>
+<h3>Can Remote Requests make a booking?</h3><p style="color:var(--muted)">No. It only creates a sample summary on this page. Any future booking would require clear permission and independent confirmation.</p>
+<h3>How would safety work?</h3><p style="color:var(--muted)">A real service would need verified adult eligibility, privacy and security controls, moderation, reporting, support and carefully controlled payments before marketplace features could launch.</p>
+</div>
+</section>
+
 <section id="request">
 <div class="section-title"><h2>Explore a remote request</h2><p>Fill in this sample form to see how a request summary could look.</p></div>
 <div class="panel"><div class="formgrid">
@@ -44,8 +99,31 @@
 </section>
 <section id="how"><div class="section-title"><h2>Designed to keep people in control</h2><p>A possible flow for a future, properly safeguarded service.</p></div><div class="steps"><div class="step"><div class="num">1</div><h3>Describe the request</h3><p>Choose a destination and explain what information is needed.</p></div><div class="step"><div class="num">2</div><h3>Review the details</h3><p>Agree on scope, timing and any costs before proceeding.</p></div><div class="step"><div class="num">3</div><h3>Confirm independently</h3><p>The requester reviews official information and makes any final booking directly.</p></div></div></section>
 </main>
-<footer class="wrap footer"><div class="footline">© TaskBridge concept preview. Fictional examples only. A real service would require secure adult eligibility checks, privacy protections, moderation, support and carefully controlled payments before launch.</div></footer>
+<footer class="wrap footer"><div class="footline"><p><a href="#dashboard">Overview</a> · <a href="#marketplace">Explore</a> · <a href="#saved">Saved ideas</a> · <a href="#reviews">Reviews</a> · <a href="#settings">Preferences</a> · <a href="#help">Help</a></p>© TaskBridge concept preview. Fictional examples only. A real service would require secure adult eligibility checks, privacy protections, moderation, support and carefully controlled payments before launch.</div></footer>
 <script>
+document.querySelectorAll('.save-demo').forEach((button)=>{
+ button.addEventListener('click',()=>{
+  button.textContent = 'Saved in preview ✓';
+  button.disabled = true;
+  const note = document.getElementById('saved-note');
+  note.textContent = 'One or more fictional examples are marked as saved for this page session.';
+ });
+});
+document.getElementById('dark-toggle').addEventListener('change',(event)=>{
+ if(event.target.checked){
+  document.documentElement.style.setProperty('--bg','#17251d');
+  document.documentElement.style.setProperty('--card','#22352a');
+  document.documentElement.style.setProperty('--ink','#f2f5f0');
+  document.documentElement.style.setProperty('--muted','#b7c6b9');
+  document.documentElement.style.setProperty('--line','#3a5140');
+ } else {
+  document.documentElement.style.setProperty('--bg','#e8eee6');
+  document.documentElement.style.setProperty('--card','#fbfcf9');
+  document.documentElement.style.setProperty('--ink','#18251e');
+  document.documentElement.style.setProperty('--muted','#647268');
+  document.documentElement.style.setProperty('--line','#d8e1d7');
+ }
+});
 document.getElementById('make').addEventListener('click',()=>{
  const from=document.getElementById('from').value, to=document.getElementById('to').value;
  const cat=document.getElementById('category').value, cur=document.getElementById('currency').value;
