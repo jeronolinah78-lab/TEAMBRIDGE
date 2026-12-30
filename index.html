@@ -83,12 +83,12 @@ body.screen-mode main > section.active-screen{display:block;animation:screenIn .
 </style>
 </head>
 <body>
-<header class="wrap top"><div class="logo">Task<span>Bridge</span></div><nav><a href="#dashboard">Overview</a><a href="#marketplace">Explore</a><a href="#request">Remote Requests</a><a href="#sandbox">Sandbox</a><a href="#help">Help</a><a class="pill" href="#dashboard">Open demo</a></nav>
+<header class="wrap top"><div class="logo">Task<span>Bridge</span></div><nav><a href="#dashboard">Overview</a><a href="#marketplace">Explore</a><a href="#request">Remote Requests</a><a href="#help">Help</a></nav>
 </header>
 <div class="wrap">
  <div class="screen-nav" id="screen-nav" aria-label="TaskBridge demo screens">
   <a href="#dashboard" data-screen="dashboard" class="active">Overview</a>
-  <a href="#sandbox" data-screen="sandbox">Accounts & chat</a>
+  
   <a href="#marketplace" data-screen="marketplace">Marketplace</a>
   <a href="#request" data-screen="request">Remote requests</a>
   <a href="#notifications" data-screen="notifications">Notifications <span id="notification-count" class="nav-count">3</span></a><a href="#saved" data-screen="saved">Saved</a>
@@ -118,58 +118,7 @@ body.screen-mode main > section.active-screen{display:block;animation:screenIn .
 </div>
 </section>
 
-<section id="sandbox">
- <div class="section-title"><h2>Interactive sandbox</h2><p>Try fictional profiles, listings and conversations in a safe, local preview.</p></div>
- <div class="demo-banner"><strong>Sandbox only:</strong> All names and activity below are fictional. Messages and listings stay in this browser session; nothing is sent to a person or published as a real job. Do not enter personal or contact information.</div>
- <div class="section-title"><h2>Demo accounts</h2><p>Choose a fictional profile to preview how a future directory might work.</p></div>
- <div class="demo-layout">
-  <div class="panel"><div class="demo-list" id="people-list">
-   <div class="demo-person"><div class="avatar">AM</div><div><strong>Alex Morgan</strong><p>Tasker · Research & organisation</p></div><button class="pill choose-person" data-person="Alex Morgan" style="padding:8px 12px">Chat</button></div>
-   <div class="demo-person"><div class="avatar">SK</div><div><strong>Sam Kimani</strong><p>Tasker · Local information</p></div><button class="pill choose-person" data-person="Sam Kimani" style="padding:8px 12px">Chat</button></div>
-   <div class="demo-person"><div class="avatar">JT</div><div><strong>Jordan Taylor</strong><p>Busy Person · Travel research</p></div><button class="pill choose-person" data-person="Jordan Taylor" style="padding:8px 12px">Chat</button></div>
-  </div></div>
-  <div class="demo-chat">
-   <div class="chat-head" id="chat-title">Demo chat · Alex Morgan</div>
-   <div class="chat-messages" id="chat-messages"><div class="bubble">Hello! This is a sample conversation in the TaskBridge sandbox.</div><div class="bubble mine">Hi Alex, I'd like to see how messaging works.</div><div class="bubble">Sure — you can type a sample message below.</div></div>
-   <div class="chat-compose"><input id="chat-input" maxlength="240" placeholder="Write a demo message…"><button class="pill" id="send-demo">Send</button></div>
-   <div class="hint">Messages are simulated and disappear when this page session ends.</div>
-  </div>
- </div>
 
- <div class="section-title"><h2>Profile previews</h2><p>Open a fictional profile to see the kind of information a member page could show.</p></div>
- <div class="account-tools" id="profile-directory">
-  <article class="profile-card"><div class="profile-avatar">AM</div><div><h3>Alex Morgan</h3><p>Tasker · Research & organisation</p><p>Enjoys turning complex information into clear, useful summaries.</p><div class="status">★ 4.9 · 18 demo reviews</div><div class="profile-actions"><button class="pill view-profile" data-profile="Alex Morgan" style="padding:8px 12px">View profile</button><button class="pill choose-person" data-person="Alex Morgan" style="padding:8px 12px">Message</button></div></div></article>
-  <article class="profile-card"><div class="profile-avatar">SK</div><div><h3>Sam Kimani</h3><p>Tasker · Local information</p><p>Helps organise public information about places and services.</p><div class="status">★ 4.8 · 12 demo reviews</div><div class="profile-actions"><button class="pill view-profile" data-profile="Sam Kimani" style="padding:8px 12px">View profile</button><button class="pill choose-person" data-person="Sam Kimani" style="padding:8px 12px">Message</button></div></div></article>
-  <article class="profile-card"><div class="profile-avatar">JT</div><div><h3>Jordan Taylor</h3><p>Busy Person · Travel research</p><p>Creates clear requests and appreciates regular progress updates.</p><div class="status">★ 5.0 · 9 demo reviews</div><div class="profile-actions"><button class="pill view-profile" data-profile="Jordan Taylor" style="padding:8px 12px">View profile</button><button class="pill choose-person" data-person="Jordan Taylor" style="padding:8px 12px">Message</button></div></div></article>
- </div>
- <div class="account-tools">
-  <div class="panel"><div class="section-title" style="margin-top:0"><h2>Demo inbox</h2><p>Choose a conversation to open it.</p></div><div class="inbox-list" id="demo-inbox">
-   <button class="inbox-row" data-open-chat="Alex Morgan"><span class="avatar">AM</span><span><strong>Alex Morgan</strong><small>Sure — happy to help with the sample.</small></span><span class="unread-dot" id="unread-alex">1</span></button>
-   <button class="inbox-row" data-open-chat="Sam Kimani"><span class="avatar">SK</span><span><strong>Sam Kimani</strong><small>I can gather some public information.</small></span><span class="unread-dot" id="unread-sam">2</span></button>
-   <button class="inbox-row" data-open-chat="Jordan Taylor"><span class="avatar">JT</span><span><strong>Jordan Taylor</strong><small>Thanks for the update!</small></span><span class="unread-dot" id="unread-jordan">1</span></button>
-  </div></div>
-  <div class="panel"><h2>Notifications</h2><p>See your updates in one simple list.</p><a class="pill" href="#notifications" style="display:inline-block;text-decoration:none;padding:8px 13px">Open notifications</a></div>
- </div>
- <div id="profile-detail" class="panel" hidden aria-live="polite"></div>
-
- <div class="section-title"><h2>Post a sample listing</h2><p>Test the listing form and see your fictional listing appear below.</p></div>
- <div class="panel">
-  <div class="formgrid">
-   <div class="field"><label for="listing-title">Listing title</label><input id="listing-title" maxlength="70" placeholder="e.g. Organise a research summary"></div>
-   <div class="field"><label for="listing-category">Category</label><select id="listing-category"><option>Research assistance</option><option>Planning & organisation</option><option>Local information</option><option>Creative support</option></select></div>
-   <div class="field full"><label for="listing-details">Description</label><textarea id="listing-details" maxlength="400" placeholder="Describe the fictional task for this preview…"></textarea></div>
-   <div class="field"><label for="listing-budget">Example budget label</label><select id="listing-budget"><option>Small sample task</option><option>Medium sample task</option><option>Large sample task</option><option>To be discussed in demo</option></select></div>
-  </div>
-  <button class="pill previewbtn" id="create-listing">Add sample listing</button>
-  <p class="hint">Use fictional details only. No money is offered or exchanged.</p>
- </div>
- <div class="section-title"><h2>Sample listings</h2><p>Fictional examples and anything you add above will appear here.</p></div>
- <div class="cards" id="demo-listings">
-  <article class="demo-listing"><div class="meta">Fictional · Research</div><h3>Compare study resources</h3><p>Organise a short list of publicly available learning resources.</p><div class="status">Demo listing · Open preview</div><div class="demo-actions"><button class="pill apply-demo" style="padding:8px 12px">Show interest</button></div></article>
-  <article class="demo-listing"><div class="meta">Fictional · Planning</div><h3>Plan a simple workspace</h3><p>Suggest a practical layout and organisation checklist.</p><div class="status">Demo listing · Open preview</div><div class="demo-actions"><button class="pill apply-demo" style="padding:8px 12px">Show interest</button></div></article>
- </div>
- <p id="sandbox-feedback" class="hint" aria-live="polite">Demo activity will be shown here.</p>
-</section>
 
 <section id="marketplace">
 <div class="section-title"><h2>Explore the marketplace concept</h2><p>Fictional examples showing how task categories could be presented.</p></div>
@@ -247,188 +196,74 @@ body.screen-mode main > section.active-screen{display:block;animation:screenIn .
 <section id="how"><div class="section-title"><h2>Designed to keep people in control</h2><p>A possible flow for a future, properly safeguarded service.</p></div><div class="steps"><div class="step"><div class="num">1</div><h3>Describe the request</h3><p>Choose a destination and explain what information is needed.</p></div><div class="step"><div class="num">2</div><h3>Review the details</h3><p>Agree on scope, timing and any costs before proceeding.</p></div><div class="step"><div class="num">3</div><h3>Confirm independently</h3><p>The requester reviews official information and makes any final booking directly.</p></div></div></section>
 </main>
 <footer class="wrap footer"><div class="footline"><p><a href="#dashboard">Overview</a> · <a href="#marketplace">Explore</a> · <a href="#saved">Saved ideas</a> · <a href="#reviews">Reviews</a> · <a href="#settings">Preferences</a> · <a href="#help">Help</a></p>© TaskBridge concept preview. Fictional examples only. A real service would require secure adult eligibility checks, privacy protections, moderation, support and carefully controlled payments before launch.</div></footer>
+
+
+<style>
+#tb-bottom-nav{position:fixed;z-index:99999;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(4,1fr);gap:4px;padding:8px 8px calc(8px + env(safe-area-inset-bottom));background:#f8faf5;border-top:1px solid #dce5d8;box-shadow:0 -5px 22px #153d2518}
+#tb-bottom-nav button{border:0;background:transparent;color:#607064;border-radius:13px;padding:7px 2px;font:600 11px Arial,sans-serif;display:flex;flex-direction:column;align-items:center;gap:4px}
+#tb-bottom-nav button.active{background:#e5eee4;color:#145b38}
+#tb-bottom-nav .tb-icon{font-size:20px;line-height:1.1}
+body{padding-bottom:88px!important}
+#tb-my-space{display:none;max-width:760px;margin:0 auto;padding:24px 16px 110px}
+#tb-my-space.active{display:block}
+.tb-profile-card{background:#fff;border:1px solid #e1e9df;border-radius:22px;padding:22px;box-shadow:0 8px 28px #1c3e2712;color:#203326}
+.tb-profile-head{display:flex;align-items:center;gap:15px;margin-bottom:18px}
+#tb-avatar{width:76px;height:76px;border-radius:50%;object-fit:cover;background:#e6eee4;border:3px solid #d6e4d5;display:grid;place-items:center;font-size:30px;overflow:hidden;flex:none}
+.tb-profile-card input,.tb-profile-card textarea{width:100%;box-sizing:border-box;border:1px solid #d8e2d6;border-radius:12px;padding:12px;margin:6px 0 14px;background:#fbfcfa;color:#203326;font:inherit}
+.tb-profile-card button{border:0;border-radius:12px;padding:12px 17px;background:#185b39;color:white;font-weight:700}
+.tb-note{font-size:12px;color:#748176}
+</style>
+<section id="tb-my-space" aria-label="My Space">
+ <div class="tb-profile-card">
+  <div class="tb-profile-head">
+   <div id="tb-avatar">👤</div>
+   <div><h2 style="margin:0 0 5px">My Space</h2><div class="tb-note">Your personal corner on TaskBridge</div></div>
+  </div>
+  <label for="tb-photo">Profile picture</label>
+  <input id="tb-photo" type="file" accept="image/*">
+  <label for="tb-display-name">Display name</label>
+  <input id="tb-display-name" type="text" placeholder="Enter your display name">
+  <label for="tb-about">About me</label>
+  <textarea id="tb-about" rows="3" placeholder="Write a short introduction"></textarea>
+  <p class="tb-note">Preview only. These details stay on this device and are not shared with anyone.</p>
+  <button type="button" id="tb-save">Save preview</button>
+  <span class="tb-note" id="tb-save-message" aria-live="polite"></span>
+ </div>
+</section>
+<nav id="tb-bottom-nav" aria-label="Main navigation">
+ <button type="button" data-dest="overview" class="active"><span class="tb-icon">⌂</span>Home</button>
+ <button type="button" data-dest="marketplace"><span class="tb-icon">⌕</span>Explore</button>
+ <button type="button" data-dest="notifications"><span class="tb-icon">♧</span>Notifications <span id="tb-notif-number"></span></button>
+ <button type="button" data-dest="tb-my-space"><span class="tb-icon">◉</span>My Space</button>
+</nav>
 <script>
-document.querySelectorAll('.save-demo').forEach((button)=>{
- button.addEventListener('click',()=>{
-  button.textContent = 'Saved in preview ✓';
-  button.disabled = true;
-  const note = document.getElementById('saved-note');
-  note.textContent = 'One or more fictional examples are marked as saved for this page session.';
- });
-});
-document.getElementById('dark-toggle').addEventListener('change',(event)=>{
- if(event.target.checked){
-  document.documentElement.style.setProperty('--bg','#17251d');
-  document.documentElement.style.setProperty('--card','#22352a');
-  document.documentElement.style.setProperty('--ink','#f2f5f0');
-  document.documentElement.style.setProperty('--muted','#b7c6b9');
-  document.documentElement.style.setProperty('--line','#3a5140');
- } else {
-  document.documentElement.style.setProperty('--bg','#e8eee6');
-  document.documentElement.style.setProperty('--card','#fbfcf9');
-  document.documentElement.style.setProperty('--ink','#18251e');
-  document.documentElement.style.setProperty('--muted','#647268');
-  document.documentElement.style.setProperty('--line','#d8e1d7');
- }
-});
-document.getElementById('make').addEventListener('click',()=>{
- const from=document.getElementById('from').value, to=document.getElementById('to').value;
- const cat=document.getElementById('category').value, cur=document.getElementById('currency').value;
- const timing=document.getElementById('timing').value, zone=document.getElementById('zone').value;
- const details=document.getElementById('details').value.trim() || 'No details added yet.';
- document.getElementById('summary').textContent=`From ${from} to ${to} · ${cat} · Currency: ${cur} · Timeframe: ${timing} · ${zone}. Details: ${details}`;
- document.getElementById('result').classList.add('show');
-});
-
-// Fictional sandbox only: all state is held in memory for this page session.
-let activeDemoPerson = "Alex Morgan";
-document.querySelectorAll(".choose-person").forEach(btn=>{
- btn.addEventListener("click",()=>{
-  activeDemoPerson = btn.dataset.person;
-  document.getElementById("chat-title").textContent = "Demo chat · " + activeDemoPerson;
-  const area = document.getElementById("chat-messages");
-  area.innerHTML = '<div class="bubble">You are viewing a fictional conversation with '+activeDemoPerson+'.</div><div class="bubble">This is a safe preview — no real person receives messages.</div>';
-  document.getElementById("sandbox-feedback").textContent = "Opened the sample conversation with "+activeDemoPerson+".";
- });
-});
-document.getElementById("send-demo").addEventListener("click",()=>{
- const input = document.getElementById("chat-input");
- const value = input.value.trim();
- if(!value){document.getElementById("sandbox-feedback").textContent="Type a sample message first.";return;}
- const area = document.getElementById("chat-messages");
- const bubble = document.createElement("div");
- bubble.className = "bubble mine";
- bubble.textContent = value;
- area.appendChild(bubble);
- const reply = document.createElement("div");
- reply.className = "bubble";
- reply.textContent = "Demo reply from "+activeDemoPerson+": Thanks! This is an automatic sample response.";
- area.appendChild(reply);
- area.scrollTop = area.scrollHeight;
- input.value = "";
- document.getElementById("sandbox-feedback").textContent = "Sample message added to the fictional chat.";
-});
-document.getElementById("chat-input").addEventListener("keydown",e=>{
- if(e.key==="Enter") document.getElementById("send-demo").click();
-});
-document.getElementById("create-listing").addEventListener("click",()=>{
- const title=document.getElementById("listing-title").value.trim();
- const details=document.getElementById("listing-details").value.trim();
- const category=document.getElementById("listing-category").value;
- const budget=document.getElementById("listing-budget").value;
- const feedback=document.getElementById("sandbox-feedback");
- if(!title || !details){feedback.textContent="Please add a sample title and description.";return;}
- const card=document.createElement("article");
- card.className="demo-listing";
- const meta=document.createElement("div");meta.className="meta";meta.textContent="Fictional · "+category;
- const heading=document.createElement("h3");heading.textContent=title;
- const desc=document.createElement("p");desc.textContent=details;
- const budgetLine=document.createElement("p");budgetLine.textContent="Example: "+budget;
- const status=document.createElement("div");status.className="status";status.textContent="Demo listing · Created in this session";
- const actions=document.createElement("div");actions.className="demo-actions";
- const interest=document.createElement("button");interest.className="pill apply-demo";interest.style.padding="8px 12px";interest.textContent="Show interest";
- actions.appendChild(interest);
- card.append(meta,heading,desc,budgetLine,status,actions);
- document.getElementById("demo-listings").prepend(card);
- document.getElementById("listing-title").value="";
- document.getElementById("listing-details").value="";
- feedback.textContent="Your fictional listing has been added to the preview below.";
-});
-document.getElementById("demo-listings").addEventListener("click",e=>{
- if(e.target.classList.contains("apply-demo")){
-  e.target.textContent="Interest noted ✓";
-  e.target.disabled=true;
-  document.getElementById("sandbox-feedback").textContent="Your interest was recorded in this demo only. No application was sent.";
- }
-});
-
-
-// Screen navigation: each main section is presented as a separate in-page screen.
 (function(){
- const sections=[...document.querySelectorAll("main > section")];
- const nav=[...document.querySelectorAll("[data-screen]")];
- const labels={dashboard:"Overview",sandbox:"Accounts & chat",marketplace:"Marketplace",request:"Remote requests",saved:"Saved ideas",reviews:"Reviews",settings:"Settings",help:"Help centre",notifications:"Notifications",categories:"Categories",how:"How it works"};
- function showScreen(id){
-  let target=document.getElementById(id);
-  if(!target || !sections.includes(target)) target=document.getElementById("dashboard");
-  sections.forEach(s=>s.classList.toggle("active-screen",s===target));
-  nav.forEach(a=>a.classList.toggle("active",a.dataset.screen===target.id));
-  const caption=document.getElementById("screen-caption");
-  if(caption) caption.textContent=(labels[target.id]||"TaskBridge")+" · Screen";
-  history.replaceState(null,"","#"+target.id);
-  window.scrollTo({top:0,behavior:"smooth"});
+ const nav=document.getElementById('tb-bottom-nav');
+ if(!nav)return;
+ const my=document.getElementById('tb-my-space');
+ const buttons=[...nav.querySelectorAll('button[data-dest]')];
+ function show(id){
+  const target=id==='tb-my-space'?my:document.getElementById(id);
+  if(!target)return;
+  document.querySelectorAll('main section').forEach(s=>s.style.display='none');
+  my.classList.remove('active');
+  if(id==='tb-my-space')my.classList.add('active');else target.style.display='block';
+  buttons.forEach(b=>b.classList.toggle('active',b.dataset.dest===id));
+  window.scrollTo({top:0,behavior:'smooth'});
  }
- document.body.classList.add("screen-mode");
- const initial=location.hash.slice(1);
- showScreen(initial || "dashboard");
- document.addEventListener("click",e=>{
-  const link=e.target.closest('a[href^="#"]');
-  if(!link) return;
-  const id=link.getAttribute("href").slice(1);
-  const target=document.getElementById(id);
-  if(target && sections.includes(target)){
-   e.preventDefault();
-   showScreen(id);
-  }
+ buttons.forEach(b=>b.addEventListener('click',()=>show(b.dataset.dest)));
+ const photo=document.getElementById('tb-photo'),avatar=document.getElementById('tb-avatar');
+ photo.addEventListener('change',()=>{
+  const f=photo.files&&photo.files[0];if(!f)return;
+  const r=new FileReader();r.onload=()=>{avatar.innerHTML='';const img=document.createElement('img');img.src=r.result;img.style='width:100%;height:100%;object-fit:cover';avatar.appendChild(img);};r.readAsDataURL(f);
  });
-})();
-
-
-// Profile cards, inbox and notifications are fictional and session-only.
-const demoProfileData={
- "Alex Morgan":{role:"Tasker · Research & organisation",bio:"Enjoys turning complex information into clear, useful summaries.",rating:"4.9",reviews:"18",skills:"Research, summaries, organisation"},
- "Sam Kimani":{role:"Tasker · Local information",bio:"Helps organise publicly available information about places and services.",rating:"4.8",reviews:"12",skills:"Local research, comparisons, enquiries"},
- "Jordan Taylor":{role:"Busy Person · Travel research",bio:"Creates clear requests and appreciates regular progress updates.",rating:"5.0",reviews:"9",skills:"Travel research, planning, clear briefs"}
-};
-document.querySelectorAll(".view-profile").forEach(btn=>btn.addEventListener("click",()=>{
- const name=btn.dataset.profile, d=demoProfileData[name], box=document.getElementById("profile-detail");
- box.hidden=false;
- box.innerHTML="";
- const h=document.createElement("h2");h.textContent=name+" · Profile";
- const role=document.createElement("p");role.textContent=d.role;
- const bio=document.createElement("p");bio.textContent=d.bio;
- const skills=document.createElement("p");skills.textContent="Demo skills: "+d.skills;
- const rating=document.createElement("p");rating.textContent="★ "+d.rating+" · "+d.reviews+" fictional reviews";
- const close=document.createElement("button");close.className="pill";close.textContent="Close profile";close.style.padding="8px 12px";close.onclick=()=>box.hidden=true;
- box.append(h,role,bio,skills,rating,close);
- box.scrollIntoView({behavior:"smooth",block:"nearest"});
-}));
-document.querySelectorAll("[data-open-chat]").forEach(btn=>btn.addEventListener("click",()=>{
- const name=btn.dataset.openChat;
- const chooser=[...document.querySelectorAll(".choose-person")].find(x=>x.dataset.person===name);
- if(chooser) chooser.click();
- const key=name==="Alex Morgan"?"alex":name==="Sam Kimani"?"sam":"jordan";
- const unread=document.getElementById("unread-"+key);if(unread) unread.textContent="✓";
- const note=document.createElement("div");note.className="notify-item";note.textContent="✓ Opened the sample conversation with "+name+".";
- document.getElementById("demo-notifications").prepend(note);
-}));
-document.getElementById("clear-notifications").addEventListener("click",()=>{
- document.getElementById("demo-notifications").innerHTML='<div class="notify-item">You are all caught up in this demo.</div>';
- document.querySelectorAll(".unread-dot").forEach(x=>x.textContent="✓");
- document.getElementById("sandbox-feedback").textContent="Demo notifications marked as read.";
-});
-
-
-// Simple notification count and list interactions (fictional preview only).
-(function(){
- const rows=[...document.querySelectorAll("[data-notification]")];
- const countEl=document.getElementById("notification-count");
- const totalEl=document.getElementById("notification-total");
- function refresh(){
-  const n=rows.filter(r=>r.classList.contains("unread")).length;
-  if(countEl){countEl.textContent=String(n);countEl.style.display=n?"inline-grid":"none";}
-  if(totalEl) totalEl.textContent=n+" unread notification"+(n===1?"":"s");
- }
- rows.forEach(row=>row.addEventListener("click",()=>{
-  row.classList.remove("unread");row.classList.add("read");refresh();
- }));
- const mark=document.getElementById("mark-all-read");
- if(mark) mark.addEventListener("click",()=>{
-  rows.forEach(row=>{row.classList.remove("unread");row.classList.add("read");});
-  refresh();
+ document.getElementById('tb-save').addEventListener('click',()=>{
+  document.getElementById('tb-save-message').textContent=' Preview updated on this device.';
  });
- refresh();
+ const count=document.querySelector('#notifications .count, #notifications [data-count], #notification-count');
+ const badge=document.getElementById('tb-notif-number');
+ if(count&&badge)badge.textContent=count.textContent.trim();
 })();
-
 </script>
+
 </body></html>
